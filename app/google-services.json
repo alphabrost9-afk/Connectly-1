@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "881458575834-8knub2t30n6eiilmhk7ia4tim94391ok.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.connectly.rkpzqv",
+            "certificate_hash": "db84fe7c5561ccc1fc62d26c95e5ecdcf9bc1bd7"
+          }
+        },
+        {
           "client_id": "881458575834-78ei1gfopbvp28efv4hu3b14pp3f05m8.apps.googleusercontent.com",
           "client_type": 3
         }
